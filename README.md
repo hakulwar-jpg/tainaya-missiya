@@ -2,6 +2,8 @@
 
 Бесплатные домашние квесты для детей 6–10 лет. Взрослый прячет подарок, ребёнок решает загадки. Регистрация не нужна.
 
+[Загадка дня с подсказкой и ответом](https://hakulwar-jpg.github.io/tainaya-missiya/daily.html)
+
 ## Новогодний квест «Операция Снежинка»
 
 [Играть с телефона](https://hakulwar-jpg.github.io/tainaya-missiya/novogodniy-kvest.html) · [Скачать шесть карточек на одном листе А4](https://github.com/hakulwar-jpg/tainaya-missiya/releases/download/v1.3.0/Snezhinka.pdf)
