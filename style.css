@@ -7,3 +7,6 @@
 @media(max-width:760px){.hero .art{height:min(102vw,46vh)}}
 #print{margin-top:16px}
 @media print{html,body,.panel,.award p{background:white;color:#101430}header,.panel button,dialog{display:none!important}.award{padding:42px 12px}.award h2{color:#101430}.panel{box-shadow:none;border:4px double #101430}small{color:#175760}.award img{filter:none}}
+
+.snow{margin:0 auto;padding-top:4vh}.snow h1{font-size:clamp(2rem,8vw,4rem)}.snow h2{margin-top:1.2em}.snow .answers{align-items:center}.snow .answers a{text-align:center}.snow .answers>*{flex:1 1 auto}.snow #copy{overflow-wrap:anywhere;color:#78eadd}.intro .winter{font-size:.92rem;margin:14px 0 0}.winter a{text-underline-offset:4px}.snow .signal{margin:24px 0}.snow button{min-height:54px}
+a.gold{border-radius:16px}.snow .answers button{margin-top:0}.snow .answers{gap:16px}

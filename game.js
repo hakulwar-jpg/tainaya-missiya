@@ -60,7 +60,7 @@ function finish(){
  $('parent').onclick=survey
 }
 function survey(){
- page('<small>Для взрослых</small><h2>Продолжим игру?</h2><p>Вот ещё пять загадок для домашнего приключения. Прочитайте их вслух и пройдите маршрут без телефона в руках ребёнка.</p><p class="extra"><a href="./zagadki.html">Открыть загадки</a></p><button class="gold" id="share">Поделиться квестом</button><p class="note" role="status" id="msg"></p><a href="./">Вернуться на главную</a>')
+ page('<small>Для взрослых</small><h2>Продолжим игру?</h2><p>Вот ещё пять загадок для домашнего приключения. Прочитайте их вслух и пройдите маршрут без телефона в руках ребёнка.</p><p class="extra"><a href="./zagadki.html">Открыть загадки</a></p><p class="extra winter"><a href="./novogodniy-kvest.html">Новогодний квест · 6 карточек для печати</a></p><button class="gold" id="share">Поделиться квестом</button><p class="note" role="status" id="msg"></p><a href="./">Вернуться на главную</a>')
  $('share').onclick=async()=>{let url='https://hakulwar-jpg.github.io/tainaya-missiya/';
  try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);message('Ссылка скопирована.')}}catch(e){if(e.name!=='AbortError')message(url)}}
 }
