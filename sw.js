@@ -1,4 +1,4 @@
-const prefix='tainaya-missiya-',version=prefix+'1.4.2'
+const prefix='tainaya-missiya-',version=prefix+'1.4.3'
 const root=self.registration.scope
 const assets=['','index.html','game.js','style.css','icon.svg','fox.webp','zagadki.html','manifest.webmanifest','192.png','512.png','novogodniy-kvest.html','snow.js'].map(x=>root+x)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
