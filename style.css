@@ -10,3 +10,6 @@
 
 .snow{margin:0 auto;padding-top:4vh}.snow h1{font-size:clamp(2rem,8vw,4rem)}.snow h2{margin-top:1.2em}.snow .answers{align-items:center}.snow .answers a{text-align:center}.snow .answers>*{flex:1 1 auto}.snow #copy{overflow-wrap:anywhere;color:#78eadd}.intro .winter{font-size:.92rem;margin:14px 0 0}.winter a{text-underline-offset:4px}.snow .signal{margin:24px 0}.snow button{min-height:54px}
 a.gold{border-radius:16px}.snow .answers button{margin-top:0}.snow .answers{gap:16px}
+#inviteTools .invitation{white-space:pre-line;overflow-wrap:anywhere;user-select:all;line-height:1.55;border-left:3px solid #78eadd;background:#151b3a;color:#ecf0ff;border-radius:0 14px 14px 0;padding:14px 16px;margin:12px 0;font-size:1rem;text-align:left}
+#inviteTools button{margin:4px 0;max-width:100%;white-space:normal}
+#inviteTools .note:empty{display:none}

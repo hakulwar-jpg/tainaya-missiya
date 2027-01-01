@@ -59,10 +59,39 @@ function finish(){
  $('print').onclick=()=>window.print();$('replay').onclick=()=>location.reload()
  $('parent').onclick=survey
 }
+function invitation(host, atFinish){
+ if(!host)return
+ const url='https://hakulwar-jpg.github.io/tainaya-missiya/'
+ const text='У Лиса пропала звезда. Сыграем в два экипажа? Каждая семья пройдёт пять заданий у себя дома. Потом созвонимся и загадаем друг другу по загадке. Квест для детей 6–10 лет, нужен только телефон.'
+ const preview=document.createElement('p')
+ preview.className='invitation'
+ preview.textContent=text+'\n'+url
+ const action=document.createElement('button')
+ action.id=atFinish?'share':'inviteShare'
+ action.className='gold'
+ action.textContent=navigator.share?'Поделиться приглашением':'Скопировать приглашение'
+ const status=document.createElement('div')
+ status.className='note'
+ status.setAttribute('role','status')
+ host.append(preview,action,status)
+ action.onclick=async()=>{
+  status.textContent=''
+  if(navigator.share){
+   try{await navigator.share({title:'Лис и пропавшая звезда',text,url});return}
+   catch(e){if(e.name==='AbortError')return}
+  }
+  try{
+   await navigator.clipboard.writeText(preview.textContent)
+   status.textContent='Приглашение скопировано. Вставьте его в сообщение друзьям.'
+  }catch{
+   status.textContent='Выделите и скопируйте текст приглашения выше вместе со ссылкой.'
+  }
+ }
+}
+invitation($('inviteTools'),false)
 function survey(){
- page('<small>Для взрослых</small><h2>Продолжим игру?</h2><p>Вот ещё пять загадок для домашнего приключения. Прочитайте их вслух и пройдите маршрут без телефона в руках ребёнка.</p><p class="extra"><a href="./zagadki.html">Открыть загадки</a></p><p class="extra winter"><a href="./novogodniy-kvest.html">Новогодний квест · 6 карточек для печати</a></p><p class="extra">Новые игры для родителей в <a href="https://max.ru/channel_tainaya_missiya" rel="noopener noreferrer" target="_blank">MAX</a> и <a href="https://ok.ru/group/70000061380793" target="_blank" rel="noopener noreferrer">Одноклассниках</a></p><button class="gold" id="share">Поделиться квестом</button><p class="note" role="status" id="msg"></p><a href="./">Вернуться на главную</a>')
- $('share').onclick=async()=>{let url='https://hakulwar-jpg.github.io/tainaya-missiya/';
- try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);message('Ссылка скопирована.')}}catch(e){if(e.name!=='AbortError')message(url)}}
+ page('<small>Для взрослых</small><h2>Продолжим игру?</h2><p>Предложите друзьям собрать второй экипаж. Пока они проходят квест, выберите дома предмет и придумайте о нём загадку.</p><div id="inviteTools"></div><p class="extra"><a href="./zagadki.html">Пять загадок для поиска подарка дома</a></p><p class="extra winter"><a href="./novogodniy-kvest.html">Новогодний квест · 6 карточек для печати</a></p><p class="extra">Новые игры для родителей в <a href="https://max.ru/channel_tainaya_missiya" rel="noopener noreferrer" target="_blank">MAX</a> и <a href="https://ok.ru/group/70000061380793" target="_blank" rel="noopener noreferrer">Одноклассниках</a></p><a href="./">Вернуться на главную</a>')
+ invitation($('inviteTools'),true)
 }
 
 
