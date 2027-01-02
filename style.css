@@ -13,3 +13,9 @@ a.gold{border-radius:16px}.snow .answers button{margin-top:0}.snow .answers{gap:
 #inviteTools .invitation{white-space:pre-line;overflow-wrap:anywhere;user-select:all;line-height:1.55;border-left:3px solid #78eadd;background:#151b3a;color:#ecf0ff;border-radius:0 14px 14px 0;padding:14px 16px;margin:12px 0;font-size:1rem;text-align:left}
 #inviteTools button{margin:4px 0;max-width:100%;white-space:normal}
 #inviteTools .note:empty{display:none}
+.nextgames{margin:24px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.nextgames small{grid-column:1/-1}
+.nextgames a{display:block;color:#dee7ff;border:1px solid #49517d;border-radius:16px;background:#161c3c;padding:18px;font-size:.95rem;line-height:1.55}
+.nextgames strong{display:block;color:#85f4ec;margin-bottom:8px;font-size:1rem}
+.nextgames a:last-child strong{color:#ffda64}
+.nextgames a:hover,.nextgames a:focus-visible{background:#242d55;outline:2px solid #85f4ec}
