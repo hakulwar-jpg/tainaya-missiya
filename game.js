@@ -90,7 +90,7 @@ function invitation(host, atFinish){
 }
 invitation($('inviteTools'),false)
 function survey(){
- page('<small>Для взрослых</small><h2>Продолжим игру?</h2><p>Предложите друзьям собрать второй экипаж. Пока они проходят квест, выберите дома предмет и придумайте о нём загадку.</p><div id="inviteTools"></div><p class="extra"><a href="./zagadki.html">Пять загадок для поиска подарка дома</a></p><p class="extra winter"><a href="./novogodniy-kvest.html">Новогодний квест · 6 карточек для печати</a></p><p class="extra">Новые игры для родителей в <a href="https://max.ru/channel_tainaya_missiya" rel="noopener noreferrer" target="_blank">MAX</a> и <a href="https://ok.ru/group/70000061380793" target="_blank" rel="noopener noreferrer">Одноклассниках</a></p><a href="./">Вернуться на главную</a>')
+ page('<small>Для взрослых</small><h2>Продолжим игру?</h2><p>Предложите друзьям собрать второй экипаж. Пока они проходят квест, выберите дома предмет и придумайте о нём загадку.</p><div id="inviteTools"></div><p class="extra"><a href="./detektiv.html">Мини-детектив на двоих · 8+</a></p><p class="extra"><a href="./zagadki.html">Пять загадок для поиска подарка дома</a></p><p class="extra winter"><a href="./novogodniy-kvest.html">Новогодний квест · 6 карточек для печати</a></p><p class="extra">Новые игры для родителей в <a href="https://max.ru/join/zENYY5-0kXrMdmMyuaeI2r-VI0hYV0WahjetMonwtp4" rel="noopener noreferrer" target="_blank">MAX</a> и <a href="https://ok.ru/group/70000061380793" target="_blank" rel="noopener noreferrer">Одноклассниках</a></p><a href="./">Вернуться на главную</a>')
  invitation($('inviteTools'),true)
 }
 

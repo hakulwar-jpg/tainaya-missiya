@@ -1,6 +1,6 @@
-const prefix='tainaya-missiya-',version=prefix+'1.6.1'
+const prefix='tainaya-missiya-',version=prefix+'1.6.2'
 const root=self.registration.scope
-const assets=['','index.html','igra-s-podarkom.html','game.js','style.css','icon.svg','fox.webp','zagadki.html','manifest.webmanifest','192.png','512.png','novogodniy-kvest.html','snow.js'].map(x=>root+x)
+const assets=['','index.html','igra-s-podarkom.html','game.js','style.css','icon.svg','fox.webp','zagadki.html','manifest.webmanifest','192.png','512.png','novogodniy-kvest.html','snow.js','detektiv.html'].map(x=>root+x)
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(version)
  await c.addAll(assets.map(x=>new Request(x,{cache:'reload'})))
